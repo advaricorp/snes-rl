@@ -253,7 +253,7 @@ list_games.py          catálogo y estado
 
 ## Legal
 
-Este repositorio **no contiene ni distribuye ROMs**. Usá volcados de cartuchos propios. Donkey Kong
+Este repositorio **no contiene ni distribuye ROMs**. Usa volcados de cartuchos propios. Donkey Kong
 Country, Super Mario World y los demás títulos son marcas de sus respectivos dueños. Es un proyecto
 independiente de investigación y aprendizaje, sin afiliación con Nintendo ni con ningún estudio.
 Código bajo [licencia MIT](LICENSE).
