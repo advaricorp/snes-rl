@@ -1,0 +1,37 @@
+{
+  "_doc": "Perfiles por genero. combos = acciones discretas (listas de botones SNES: B Y A X L R UP DOWN LEFT RIGHT SELECT START). reward: progress = por pixel nuevo de x (scroll de camara), native = recompensa del scenario.json de stable-retro (casi siempre puntaje), health = por punto de vida perdido (negativo), enemy_health = por punto de vida quitado al rival, death = al perder una vida. patience = pasos sin progreso antes de cortar el episodio (0 = sin corte).",
+  "platformer": {
+    "combos": [[], ["RIGHT"], ["RIGHT", "Y"], ["RIGHT", "B"], ["RIGHT", "Y", "B"], ["B"], ["Y"],
+               ["LEFT"], ["LEFT", "B"], ["DOWN"], ["UP"]],
+    "reward": {"progress": 0.05, "death": -1.0},
+    "patience": 400,
+    "end_on_life_loss": true
+  },
+  "beatemup": {
+    "combos": [[], ["RIGHT"], ["LEFT"], ["UP"], ["DOWN"], ["Y"], ["B"], ["A"], ["RIGHT", "Y"],
+               ["LEFT", "Y"], ["UP", "RIGHT"], ["DOWN", "RIGHT"], ["RIGHT", "B"]],
+    "reward": {"progress": 0.03, "native": 0.01, "health": -0.05, "death": -1.0},
+    "patience": 900,
+    "end_on_life_loss": true
+  },
+  "shmup": {
+    "combos": [["Y"], ["UP", "Y"], ["DOWN", "Y"], ["LEFT", "Y"], ["RIGHT", "Y"], ["UP", "RIGHT", "Y"],
+               ["UP", "LEFT", "Y"], ["DOWN", "RIGHT", "Y"], ["DOWN", "LEFT", "Y"], ["B"]],
+    "reward": {"survive": 0.01, "native": 0.01, "death": -1.0},
+    "patience": 0,
+    "end_on_life_loss": true
+  },
+  "fighting": {
+    "combos": [[], ["LEFT"], ["RIGHT"], ["UP"], ["DOWN"], ["Y"], ["B"], ["A"], ["X"], ["L"], ["R"],
+               ["DOWN", "Y"], ["DOWN", "B"], ["RIGHT", "Y"], ["LEFT", "B"]],
+    "reward": {"enemy_health": 0.1, "health": -0.1},
+    "patience": 0,
+    "end_on_life_loss": false
+  },
+  "puzzle": {
+    "combos": [[], ["UP"], ["DOWN"], ["LEFT"], ["RIGHT"], ["A"], ["B"], ["L"], ["R"]],
+    "reward": {"native": 1.0},
+    "patience": 0,
+    "end_on_life_loss": false
+  }
+}

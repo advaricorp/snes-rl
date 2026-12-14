@@ -1,0 +1,16 @@
+# ROMs: NUNCA se suben (copyright). Cada quien usa el volcado de su propio cartucho.
+/roms
+*.sfc
+*.smc
+*.zip
+integrations/**/rom.sfc
+integrations/**/rom.sha
+
+# Resultados de entrenamiento (modelos, videos, logs, savestates generados)
+/outputs
+*.state.tmp
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc

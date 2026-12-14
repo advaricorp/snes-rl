@@ -1,0 +1,11 @@
+[project]
+name = "snes-rl"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "imageio[ffmpeg]>=2.38.2",
+    "opencv-python-headless>=5.1.0.95",
+    "stable-baselines3>=2.9.2",
+    "stable-retro>=1.0.2",
+    "tensorboard>=2.22.0",
+]
