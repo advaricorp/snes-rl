@@ -1,6 +1,7 @@
 [project]
 name = "snes-rl"
 version = "0.1.0"
+authors = [{ name = "Adrian V." }]
 requires-python = ">=3.12"
 dependencies = [
     "imageio[ffmpeg]>=2.38.2",
