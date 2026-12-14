@@ -20,21 +20,21 @@ Nadie le explicó cómo se juega.*
 
 ## En corto (para todos)
 
-Este programa **aprende a jugar juegos de SNES por prueba y error**, como un chico que agarra el
+Este programa **aprende a jugar juegos de SNES por prueba y error**, como un niño que agarra el
 control por primera vez:
 
-1. **Mira la pantalla.** Ve la misma imagen que verías vos (en gris y más chica).
+1. **Mira la pantalla.** Ve la misma imagen que verías tú (en gris y más chica).
 2. **Aprieta botones.** Al principio, casi al azar.
 3. **Recibe premios o castigos.** Puntos por avanzar en el nivel, castigo por morir.
 4. **Repite miles de veces**, en **24 consolas emuladas en paralelo**, y de a poco descubre qué
    botones conviene apretar en cada situación.
 
-No tiene reglas escritas a mano del tipo "si viene un enemigo, saltá". Solo sabe *qué es lo bueno*
+No tiene reglas escritas a mano del tipo "si viene un enemigo, salta". Solo sabe *qué es lo bueno*
 (avanzar) y *qué es lo malo* (morir). Todo lo demás lo descubre.
 
 Un truco lo acelera mucho: cada vez que el agente llega a una parte nueva del nivel, se **guarda la
 partida ahí**. Así, en vez de rejugar todo el nivel después de cada muerte, practica directamente
-las partes difíciles, igual que cuando usás un *save state*.
+las partes difíciles, igual que cuando usas un *save state*.
 
 **Resultado en Donkey Kong Country:** en ~20 minutos de entrenamiento, el agente pasó de apretar
 botones al azar (~900 px de avance) a recorrer casi todo el nivel 1 (~4,400 px) **arrancando desde
